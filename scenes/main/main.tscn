@@ -2,6 +2,7 @@
 
 [ext_resource type="PackedScene" uid="uid://dl0riyfe8yk" path="res://scenes/player/player.tscn" id="1_hyk8p"]
 [ext_resource type="PackedScene" uid="uid://ml4hh7obwpco" path="res://scenes/wall/wall.tscn" id="2_iuonh"]
+[ext_resource type="PackedScene" uid="uid://cakgx0gvky3wh" path="res://scenes/coin/coin.tscn" id="3_k2fmo"]
 
 [node name="Main" type="Node2D" unique_id=2070785825]
 
@@ -21,3 +22,12 @@ rotation = 1.5707964
 [node name="Wall (Right)" parent="." unique_id=1678689004 instance=ExtResource("2_iuonh")]
 position = Vector2(1076, -613)
 rotation = 1.5707964
+
+[node name="Coin" parent="." unique_id=1597428267 instance=ExtResource("3_k2fmo")]
+position = Vector2(-283, -300)
+
+[node name="Coin2" parent="." unique_id=1229191160 instance=ExtResource("3_k2fmo")]
+position = Vector2(-279, -159)
+
+[node name="Coin3" parent="." unique_id=1187478280 instance=ExtResource("3_k2fmo")]
+position = Vector2(-283, -431)
