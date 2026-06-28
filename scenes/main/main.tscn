@@ -1,26 +1,29 @@
 [gd_scene format=3 uid="uid://cyrq6bfh3lci8"]
 
+[ext_resource type="Script" uid="uid://cwsrtdu66u6tv" path="res://scenes/main/main.gd" id="1_6q06x"]
 [ext_resource type="PackedScene" uid="uid://dl0riyfe8yk" path="res://scenes/player/player.tscn" id="1_hyk8p"]
 [ext_resource type="PackedScene" uid="uid://ml4hh7obwpco" path="res://scenes/wall/wall.tscn" id="2_iuonh"]
 [ext_resource type="PackedScene" uid="uid://cakgx0gvky3wh" path="res://scenes/coin/coin.tscn" id="3_k2fmo"]
+[ext_resource type="PackedScene" uid="uid://esdhwvvvafsv" path="res://scenes/ui/ui.tscn" id="5_ow5a4"]
 
 [node name="Main" type="Node2D" unique_id=2070785825]
+script = ExtResource("1_6q06x")
 
 [node name="Player" parent="." unique_id=1265813685 instance=ExtResource("1_hyk8p")]
 position = Vector2(556, -79)
 
 [node name="Wall (Top)" parent="." unique_id=445705856 instance=ExtResource("2_iuonh")]
-position = Vector2(-22, -540)
+position = Vector2(-98, -538)
 
 [node name="Wall (Bottom)" parent="." unique_id=1762955538 instance=ExtResource("2_iuonh")]
-position = Vector2(-22, 440)
+position = Vector2(-96, 233)
 
 [node name="Wall (Left)" parent="." unique_id=1315200338 instance=ExtResource("2_iuonh")]
-position = Vector2(56, -613)
+position = Vector2(-21, -615)
 rotation = 1.5707964
 
 [node name="Wall (Right)" parent="." unique_id=1678689004 instance=ExtResource("2_iuonh")]
-position = Vector2(1076, -613)
+position = Vector2(797, -616)
 rotation = 1.5707964
 
 [node name="Coin" parent="." unique_id=1597428267 instance=ExtResource("3_k2fmo")]
@@ -31,3 +34,5 @@ position = Vector2(-279, -159)
 
 [node name="Coin3" parent="." unique_id=1187478280 instance=ExtResource("3_k2fmo")]
 position = Vector2(-283, -431)
+
+[node name="UI" parent="." unique_id=1455214042 instance=ExtResource("5_ow5a4")]

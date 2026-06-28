@@ -6,7 +6,7 @@
 [sub_resource type="CircleShape2D" id="CircleShape2D_q2ye3"]
 radius = 23.51
 
-[node name="Coin" type="Area2D" unique_id=1597428267]
+[node name="Coin" type="Area2D" unique_id=1597428267 groups=["coins"]]
 script = ExtResource("1_u0637")
 
 [node name="Sprite2D" type="Sprite2D" parent="." unique_id=445255206]
